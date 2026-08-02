@@ -17,13 +17,13 @@ const Footer = () => {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 sm:gap-10 md:gap-12 mb-12 sm:mb-16">
           <div className="col-span-2">
             <Link to="/" className="font-serif text-2xl sm:text-3xl font-bold tracking-wider mb-4 sm:mb-6 block">
-              SPROUT.
+              Architecture
             </Link>
             <p className="text-white/60 font-light max-w-sm leading-relaxed text-sm sm:text-base">
               A design studio focused on creating digital experiences that inspire, engage, and elevate brands to their fullest potential.
             </p>
           </div>
-          
+
           <div>
             <h4 className="uppercase tracking-widest text-xs sm:text-sm font-semibold mb-4 sm:mb-6">Navigation</h4>
             <ul className="space-y-3 sm:space-y-4">
@@ -33,7 +33,7 @@ const Footer = () => {
               <li><Link to="/contact" className="text-white/60 hover:text-white transition-colors text-sm sm:text-base">Contact</Link></li>
             </ul>
           </div>
-          
+
           <div>
             <h4 className="uppercase tracking-widest text-xs sm:text-sm font-semibold mb-4 sm:mb-6">Connect</h4>
             <div className="flex space-x-4 sm:space-x-6 mb-6 sm:mb-8">
@@ -51,7 +51,7 @@ const Footer = () => {
             <a href="tel:+918595650016" className="text-white/60 hover:text-white transition-colors block text-sm sm:text-base">+91 85956 50016</a>
           </div>
         </div>
-        
+
         <div className="border-t border-white/10 pt-6 sm:pt-8 flex flex-col md:flex-row justify-between items-center text-xs sm:text-sm text-white/40 gap-3 sm:gap-4">
           <p>&copy; {new Date().getFullYear()} Sprout Studio. All rights reserved.</p>
           <div className="flex space-x-4 sm:space-x-6">
